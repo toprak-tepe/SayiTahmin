@@ -6,35 +6,21 @@ A simple **Turkish command-line number guessing game** developed with Python.
 
 **Python Number Guessing Game** is a beginner-friendly game created to practice fundamental Python programming concepts.
 
-The application provides a **Turkish-language command-line interface** and challenges the player to guess a randomly generated number based on the selected difficulty level.
+The player tries to guess a randomly generated number based on the selected difficulty level. The game includes a limited number of attempts, guess history, scoring, replay functionality, and input validation.
 
 ## ✨ Features
 
-* 🎯 Number guessing game
-* 🟢 Easy difficulty
-* 🟡 Medium difficulty
-* 🔴 Hard difficulty
-* 🔢 Randomly generated numbers
-* ❤️ Limited number of attempts
-* ⌨️ Input validation
+* 🎮 Three difficulty levels
+* 🔢 Random number generation
+* 🎯 Limited attempts
+* 📜 Guess history
+* 🏆 Score system
 * 🔄 Replay system
+* ❌ Input validation
+* 🛡️ Error handling with `try/except`
 * 🇹🇷 Turkish-language interface
 * 💻 Command-line interface
 * 🐍 Written entirely in Python
-
-## 🎮 Difficulty Levels
-
-| Difficulty | Number Range | Attempts |
-| ---------- | ------------ | -------- |
-| 🟢 Easy    | 1 - 10       | 3        |
-| 🟡 Medium  | 1 - 100      | 5        |
-| 🔴 Hard    | 1 - 1000     | 7        |
-
-The game gives hints after each guess:
-
-* **"Daha Büyük Bir Sayı!"** → The target number is higher.
-* **"Daha Küçük Bir Sayı!"** → The target number is lower.
-* **"Bildin!"** → The player guessed correctly.
 
 ## 🚀 Getting Started
 
@@ -62,6 +48,14 @@ Run the program:
 python main.py
 ```
 
+## 🎮 Difficulty Levels
+
+| Difficulty | Number Range | Attempts | Score     |
+| ---------- | ------------ | -------- | --------- |
+| 🟢 Easy    | 1-10         | 3        | 10 points |
+| 🟡 Medium  | 1-100        | 5        | 20 points |
+| 🔴 Hard    | 1-1000       | 7        | 30 points |
+
 ## 🛠️ Technologies
 
 * **Python 3**
@@ -70,20 +64,9 @@ python main.py
 
 ## 📚 Purpose
 
-This project was created as part of my journey to learn Python and develop my programming skills.
+This is the **second project** I created while learning Python and improving my programming skills.
 
-While developing this project, I practiced fundamental Python concepts such as:
-
-* Functions
-* `return`
-* `if / elif / else`
-* `while` loops
-* Variables
-* User input
-* Exception handling with `try / except`
-* The `random` module
-
-The project is currently designed with a **Turkish-language interface** and may receive new features and improvements as I continue learning.
+The project is currently designed with a **Turkish-language interface** and will continue to receive new features and improvements as I learn more about Python.
 
 ## 📄 License
 
